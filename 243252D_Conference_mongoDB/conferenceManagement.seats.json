@@ -1,0 +1,105 @@
+[{
+  "_id": {
+    "$oid": "6b155cb4167e7a22e5e72317"
+  },
+  "seatNumber": "A1",
+  "seatingCategory": "Standard",
+  "status": "Booked",
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b156c5c08a513d4c3986554"
+  },
+  "seatNumber": "A2",
+  "seatingCategory": "Standard",
+  "status": "Booked",
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b156caa6d0b42473eb911af"
+  },
+  "seatNumber": "A3",
+  "seatingCategory": "Standard",
+  "status": "Available",
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b15719c44a43cf957e00ce0"
+  },
+  "seatNumber": "B1",
+  "seatingCategory": "VIP",
+  "status": "Available",
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b15719f44a43cf957e00ce2"
+  },
+  "seatNumber": "B2",
+  "seatingCategory": "VIP",
+  "status": "Available",
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1571a144a43cf957e00ce4"
+  },
+  "seatNumber": "B3",
+  "seatingCategory": "VIP",
+  "status": "Booked",
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1574ea8e5443327026bad2"
+  },
+  "seatNumber": "A4",
+  "seatingCategory": "Standard",
+  "status": "Booked",
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+}]

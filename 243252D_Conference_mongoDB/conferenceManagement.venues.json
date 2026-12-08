@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  },
+  "name": "VFC Sembawang",
+  "address": "55 Sembawang Drive, Singapore 757614",
+  "postalCode": "757614",
+  "capacity": 15,
+  "availableCapacity": 11,
+  "facilities": [
+    "Main Hall, Prayer Room, Growth Track room"
+  ],
+  "__v": 0
+}]

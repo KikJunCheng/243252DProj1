@@ -1,0 +1,88 @@
+[{
+  "_id": {
+    "$oid": "6b155e1a4f76b212c88eb0aa"
+  },
+  "passType": "Full Pass Standard",
+  "seatType": "Standard",
+  "pricing": {
+    "earlyBird": {
+      "price": 80,
+      "startDate": {
+        "$date": "2026-05-01T00:00:00.000Z"
+      },
+      "endDate": {
+        "$date": "2026-06-01T00:00:00.000Z"
+      }
+    },
+    "regular": {
+      "price": 100,
+      "startDate": {
+        "$date": "2026-07-01T00:00:00.000Z"
+      },
+      "endDate": {
+        "$date": "2026-10-01T00:00:00.000Z"
+      }
+    },
+    "lateRegistration": {
+      "price": 125,
+      "startDate": {
+        "$date": "2026-11-02T00:00:00.000Z"
+      },
+      "endDate": {
+        "$date": "2026-12-11T00:00:00.000Z"
+      }
+    }
+  },
+  "totalQuantity": 10,
+  "availableQuantity": 5,
+  "description": "Full access to the conference",
+  "status": "Available",
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b15727c44a43cf957e00cfc"
+  },
+  "passType": "Full Pass VIP",
+  "seatType": "VIP",
+  "pricing": {
+    "earlyBird": {
+      "price": 120,
+      "startDate": {
+        "$date": "2026-05-01T00:00:00.000Z"
+      },
+      "endDate": {
+        "$date": "2026-06-01T00:00:00.000Z"
+      }
+    },
+    "regular": {
+      "price": 150,
+      "startDate": {
+        "$date": "2026-07-01T00:00:00.000Z"
+      },
+      "endDate": {
+        "$date": "2026-10-01T00:00:00.000Z"
+      }
+    },
+    "lateRegistration": {
+      "price": 200,
+      "startDate": {
+        "$date": "2026-11-02T00:00:00.000Z"
+      },
+      "endDate": {
+        "$date": "2026-12-11T00:00:00.000Z"
+      }
+    }
+  },
+  "totalQuantity": 5,
+  "availableQuantity": 4,
+  "description": "Full VIP access to the conference",
+  "status": "Available",
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  }
+}]

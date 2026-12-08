@@ -1,0 +1,140 @@
+[{
+  "_id": {
+    "$oid": "6b15606c205f5beb8e8395a4"
+  },
+  "userId": {
+    "$oid": "6b1546ce016fce26bc39dc78"
+  },
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "ticketId": {
+    "$oid": "6b155e1a4f76b212c88eb0aa"
+  },
+  "selectedDays": [
+    {
+      "$date": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "$date": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "$date": "2026-12-14T00:00:00.000Z"
+    }
+  ],
+  "seatId": {
+    "$oid": "6b155cb4167e7a22e5e72317"
+  },
+  "amountPaid": 112.5,
+  "status": "Confirmed",
+  "paymentStatus": "Paid",
+  "bookingDate": {
+    "$date": "2026-12-06T13:17:32.558Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b156c7608a513d4c3986567"
+  },
+  "userId": {
+    "$oid": "6b1546ce016fce26bc39dc78"
+  },
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "ticketId": {
+    "$oid": "6b155e1a4f76b212c88eb0aa"
+  },
+  "selectedDays": [
+    {
+      "$date": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "$date": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "$date": "2026-12-14T00:00:00.000Z"
+    }
+  ],
+  "seatId": {
+    "$oid": "6b156c5c08a513d4c3986554"
+  },
+  "amountPaid": 112.5,
+  "status": "Confirmed",
+  "paymentStatus": "Paid",
+  "bookingDate": {
+    "$date": "2026-12-06T14:08:54.046Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b156cc36d0b42473eb911c3"
+  },
+  "userId": {
+    "$oid": "6b1546ce016fce26bc39dc78"
+  },
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "ticketId": {
+    "$oid": "6b155e1a4f76b212c88eb0aa"
+  },
+  "selectedDays": [
+    {
+      "$date": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "$date": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "$date": "2026-12-14T00:00:00.000Z"
+    }
+  ],
+  "seatId": {
+    "$oid": "6b1574ea8e5443327026bad2"
+  },
+  "amountPaid": 112.5,
+  "status": "Confirmed",
+  "paymentStatus": "Paid",
+  "bookingDate": {
+    "$date": "2026-12-06T14:10:11.245Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1573c88e5443327026baab"
+  },
+  "userId": {
+    "$oid": "6b15723344a43cf957e00cf4"
+  },
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "ticketId": {
+    "$oid": "6b15727c44a43cf957e00cfc"
+  },
+  "selectedDays": [
+    {
+      "$date": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "$date": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "$date": "2026-12-14T00:00:00.000Z"
+    }
+  ],
+  "seatId": {
+    "$oid": "6b1571a144a43cf957e00ce4"
+  },
+  "amountPaid": 200,
+  "status": "Confirmed",
+  "paymentStatus": "Paid",
+  "bookingDate": {
+    "$date": "2026-12-06T14:40:08.027Z"
+  },
+  "__v": 0
+}]

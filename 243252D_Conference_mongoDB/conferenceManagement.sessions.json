@@ -1,0 +1,87 @@
+[{
+  "_id": {
+    "$oid": "6b15415168571f61dd49770a"
+  },
+  "title": "Workshop 1",
+  "description": "Guess the character",
+  "date": {
+    "$date": "2026-12-12T00:00:00.000Z"
+  },
+  "startTime": "09:00",
+  "endTime": "10:00",
+  "bibleReferences": [],
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "room": "Prayer Room",
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  },
+  "speakerId": {
+    "$oid": "6b153f9c70ae15d1047af230"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b15755e8e5443327026bae7"
+  },
+  "title": "Workshop 2",
+  "description": "Throw ball",
+  "date": {
+    "$date": "2026-12-12T00:00:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "11:00",
+  "bibleReferences": [],
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "room": "Prayer Room",
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1575888e5443327026baec"
+  },
+  "title": "Workshop 3",
+  "description": "Cooking",
+  "date": {
+    "$date": "2026-12-13T00:00:00.000Z"
+  },
+  "startTime": "9:00",
+  "endTime": "12:00",
+  "bibleReferences": [],
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "room": "Prayer Room",
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b15759a8e5443327026baee"
+  },
+  "title": "Workshop 4",
+  "description": "Sermon",
+  "date": {
+    "$date": "2026-12-14T00:00:00.000Z"
+  },
+  "startTime": "9:00",
+  "endTime": "16:00",
+  "bibleReferences": [],
+  "__v": 0,
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "room": "Prayer Room",
+  "venueId": {
+    "$oid": "6b155fb7205f5beb8e83954b"
+  }
+}]

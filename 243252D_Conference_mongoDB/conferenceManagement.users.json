@@ -1,0 +1,22 @@
+[{
+  "_id": {
+    "$oid": "6b1546ce016fce26bc39dc78"
+  },
+  "name": "Mark",
+  "email": "mark@gmail.com",
+  "password": "asdkaljflksadjk",
+  "contactNumber": "88888888",
+  "isMember": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b15723344a43cf957e00cf4"
+  },
+  "name": "John",
+  "email": "john@gmail.com",
+  "password": "asdkaljflksadjk",
+  "contactNumber": "88828882",
+  "isMember": false,
+  "__v": 0
+}]

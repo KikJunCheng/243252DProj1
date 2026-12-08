@@ -1,0 +1,1644 @@
+{
+  "info": {
+    "_postman_id": "2aab4a72-18c2-4cfe-825f-bea76a9aab80",
+    "name": "Conference",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60082684",
+    "_collection_link": "https://go.postman.co/collection/60082684-2aab4a72-18c2-4cfe-825f-bea76a9aab80?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Add Conference",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "title",
+              "value": "Elevate Conference 2026"
+            },
+            {
+              "key": "startDate",
+              "value": "2026-12-12"
+            },
+            {
+              "key": "startTime",
+              "value": "09:00"
+            },
+            {
+              "key": "endDate",
+              "value": "2026-12-14"
+            },
+            {
+              "key": "status",
+              "value": "Upcoming"
+            },
+            {
+              "key": "language",
+              "value": "Chinese"
+            },
+            {
+              "key": "endTime",
+              "value": "17:00"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/conferences/add",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "add"
+          ]
+        },
+        "description": "Administrators can create new conferences with details such as title, dates,time and language."
+      },
+      "response": []
+    },
+    {
+      "name": "Update Conference",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "id",
+              "value": "6b1534669ba0013ae0fc1d20"
+            },
+            {
+              "key": "title",
+              "value": "VFC"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/conferences/updateConferenceById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "updateConferenceById"
+          ]
+        },
+        "description": "Administrators can modify existing conference details"
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Conference",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "conferenceId",
+              "value": "6b1534669ba0013ae0fc1d20"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/conferences/deleteConferenceById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "deleteConferenceById"
+          ]
+        },
+        "description": "Administrators can remove conferences from the system"
+      },
+      "response": []
+    },
+    {
+      "name": "Add Venue",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "VFC Sembawang"
+            },
+            {
+              "key": "address",
+              "value": "55 Sembawang Drive, Singapore 757614"
+            },
+            {
+              "key": "postalCode",
+              "value": "757614"
+            },
+            {
+              "key": "capacity",
+              "value": "15"
+            },
+            {
+              "key": "facilities",
+              "value": "Main Hall, Prayer Room, Growth Track room"
+            },
+            {
+              "key": "availableCapacity",
+              "value": "15"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/venues/add",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "venues",
+            "add"
+          ]
+        },
+        "description": "Administrators can add new venues based on name, address, postalCode, capacity, availableCapacity, and facilities."
+      },
+      "response": []
+    },
+    {
+      "name": "Update Venue",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "venueId",
+              "value": "6b155fb7205f5beb8e83954b"
+            },
+            {
+              "key": "name",
+              "value": "VFC Tampines",
+              "disabled": true
+            },
+            {
+              "key": "address",
+              "value": "20 Tampines Street 43, Singapore",
+              "disabled": true
+            },
+            {
+              "key": "postalCode",
+              "value": "529151",
+              "disabled": true
+            },
+            {
+              "key": "capacity",
+              "value": "15"
+            },
+            {
+              "key": "facilities",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "availableCapacity",
+              "value": "15"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/venues/updateVenueById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "venues",
+            "updateVenueById"
+          ]
+        },
+        "description": "Administrators can modify venue details, including name, address, postal code, capacity and facilities."
+      },
+      "response": []
+    },
+    {
+      "name": "Delete venue",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "venueId",
+              "value": "6b155fb7205f5beb8e83954b"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/venues/deleteVenueById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "venues",
+            "deleteVenueById"
+          ]
+        },
+        "description": "Delete venue based on venue id"
+      },
+      "response": []
+    },
+    {
+      "name": "Add Speaker",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Jonathan"
+            },
+            {
+              "key": "role",
+              "value": "Pastor"
+            },
+            {
+              "key": "church",
+              "value": "VFC"
+            },
+            {
+              "key": "country",
+              "value": "Singapoire"
+            },
+            {
+              "key": "email",
+              "value": "john@gmail.com"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/speakers/add",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "speakers",
+            "add"
+          ]
+        },
+        "description": "Add speaker, it fields are name, role, church, country, email"
+      },
+      "response": []
+    },
+    {
+      "name": "Update Speaker",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "speakerId",
+              "value": "6b153f6770ae15d1047af22a"
+            },
+            {
+              "key": "name",
+              "value": "Jeremy"
+            },
+            {
+              "key": "role",
+              "value": "Teacher"
+            },
+            {
+              "key": "church",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "country",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "email",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/speakers/updateSpeakerById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "speakers",
+            "updateSpeakerById"
+          ]
+        },
+        "description": "Administrators can modify existing speaker details"
+      },
+      "response": []
+    },
+    {
+      "name": "delete speaker",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "speakerId",
+              "value": "6b153f6770ae15d1047af22a"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/speakers/deleteSpeakerById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "speakers",
+            "deleteSpeakerById"
+          ]
+        },
+        "description": "Administrators can remove speakers from the system"
+      },
+      "response": []
+    },
+    {
+      "name": "Add Session",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "title",
+              "value": "Workshop 4"
+            },
+            {
+              "key": "description",
+              "value": "Sermon"
+            },
+            {
+              "key": "date",
+              "value": "2026-12-14"
+            },
+            {
+              "key": "startTime",
+              "value": "9:00"
+            },
+            {
+              "key": "endTime",
+              "value": "16:00"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/sessions/add",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "sessions",
+            "add"
+          ]
+        },
+        "description": "Administrator can create sessions with details such as title, description,date and time."
+      },
+      "response": []
+    },
+    {
+      "name": "Update Session",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "sessionId",
+              "value": "6b15405068571f61dd497705"
+            },
+            {
+              "key": "conferenceId",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "title",
+              "value": "Workshop 2"
+            },
+            {
+              "key": "description",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "speakerId",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "date",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "startTime",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "endTime",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "venueId",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "room",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/sessions/updateSessionById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "sessions",
+            "updateSessionById"
+          ],
+          "query": [
+            {
+              "key": "",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        },
+        "description": "Administrators can modify existing session information"
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Session",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "sessionId",
+              "value": "6b15405068571f61dd497705"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/sessions/deleteSessionById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "sessions",
+            "deleteSessionById"
+          ]
+        },
+        "description": "Administrator can delete sessions based on session id"
+      },
+      "response": []
+    },
+    {
+      "name": "Add Ticket",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "passType",
+              "value": "Full Pass VIP"
+            },
+            {
+              "key": "earlyBirdPrice",
+              "value": "120"
+            },
+            {
+              "key": "earlyBirdStart",
+              "value": "2026-05-01"
+            },
+            {
+              "key": "earlyBirdEnd",
+              "value": "2026-06-01"
+            },
+            {
+              "key": "regularPrice",
+              "value": "150"
+            },
+            {
+              "key": "regularStart",
+              "value": "2026-07-01"
+            },
+            {
+              "key": "regularEnd",
+              "value": "2026-10-01"
+            },
+            {
+              "key": "latePrice",
+              "value": "200"
+            },
+            {
+              "key": "lateStart",
+              "value": "2026-11-02"
+            },
+            {
+              "key": "lateEnd",
+              "value": "2026-12-11"
+            },
+            {
+              "key": "totalQuantity",
+              "value": "5"
+            },
+            {
+              "key": "description",
+              "value": "Full VIP access to the conference"
+            },
+            {
+              "key": "status",
+              "value": "Available"
+            },
+            {
+              "key": "seatType",
+              "value": "Standard"
+            },
+            {
+              "key": "availableQuantity",
+              "value": "5"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/tickets/add",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "tickets",
+            "add"
+          ]
+        },
+        "description": "Administrators can create tickets for different conferences."
+      },
+      "response": []
+    },
+    {
+      "name": "Update Ticket",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "ticketId",
+              "value": "6b15431868571f61dd49770c"
+            },
+            {
+              "key": "conferenceId",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "passType",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "seatType",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "earlyBirdPrice",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "earlyBirdStart",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "earlyBirdEnd",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "regularPrice",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "regularStart",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "regularEnd",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "latePrice",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "lateStart",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "lateEnd",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "totalQuantity",
+              "value": "11"
+            },
+            {
+              "key": "description",
+              "value": "No ACcess"
+            },
+            {
+              "key": "status",
+              "value": "unavailable"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/tickets/updateTicketById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "tickets",
+            "updateTicketById"
+          ]
+        },
+        "description": "Administrators can modify ticket information and pricing."
+      },
+      "response": []
+    },
+    {
+      "name": "delete ticket",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "ticketId",
+              "value": "6b1543ac28dbc99d65bf0929"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/tickets/deleteTicketById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "tickets",
+            "deleteTicketById"
+          ]
+        },
+        "description": "Administrators can remove ticket from the system"
+      },
+      "response": []
+    },
+    {
+      "name": "Add user",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "John"
+            },
+            {
+              "key": "email",
+              "value": "john@gmail.com"
+            },
+            {
+              "key": "password",
+              "value": "asdkaljflksadjk"
+            },
+            {
+              "key": "contactNumber",
+              "value": "88828882"
+            },
+            {
+              "key": "isMember",
+              "value": "false"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/users/register",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "users",
+            "register"
+          ]
+        },
+        "description": "User can register a new account for with details such as name, email, password, contactNumber, isMember."
+      },
+      "response": []
+    },
+    {
+      "name": "Update user",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "mark@gmail.com"
+            },
+            {
+              "key": "name",
+              "value": "John"
+            },
+            {
+              "key": "password",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "contactNumber",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "isMember",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/users/updateUserByEmail",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "users",
+            "updateUserByEmail"
+          ]
+        },
+        "description": "User can modify their own account information."
+      },
+      "response": []
+    },
+    {
+      "name": "Delete user",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "mark@gmail.com"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/users/deleteUserByEmail",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "users",
+            "deleteUserByEmail"
+          ]
+        },
+        "description": "Both administrators and users can delete user accounts"
+      },
+      "response": []
+    },
+    {
+      "name": "Assign venue to conference",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "venueId",
+              "value": "6b155fb7205f5beb8e83954b"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/conferences/assignConferenceAVenue/:title",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "assignConferenceAVenue",
+            ":title"
+          ],
+          "variable": [
+            {
+              "key": "title",
+              "value": "Elevate Conference 2026"
+            }
+          ]
+        },
+        "description": "Administrators can assign venues to conferences based on venue Id"
+      },
+      "response": []
+    },
+    {
+      "name": "Set venue conference and room to session",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "conferenceId",
+              "value": "6b153d5044548fdcc03d758d"
+            },
+            {
+              "key": "venueId",
+              "value": "6b155fb7205f5beb8e83954b"
+            },
+            {
+              "key": "room",
+              "value": "Prayer Room"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/sessions/setVenueAndConference/:title",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "sessions",
+            "setVenueAndConference",
+            ":title"
+          ],
+          "variable": [
+            {
+              "key": "title",
+              "value": "Workshop 4"
+            }
+          ]
+        },
+        "description": "Administrators can set venue and conference information to session using their ids."
+      },
+      "response": []
+    },
+    {
+      "name": "Find Conference by session title",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "title",
+              "value": "Workshop 1"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/conferences/search/bySessionTitle",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "search",
+            "bySessionTitle"
+          ]
+        },
+        "description": "Users can find conferences by session title."
+      },
+      "response": []
+    },
+    {
+      "name": "Search By language",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/conferences/searchByLanguage?language=Chinese",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "searchByLanguage"
+          ],
+          "query": [
+            {
+              "key": "language",
+              "value": "Chinese"
+            }
+          ]
+        },
+        "description": "Users can search for the conferences they want based on language"
+      },
+      "response": []
+    },
+    {
+      "name": "Get days before conference",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/conferences/daysBefore/:title",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "daysBefore",
+            ":title"
+          ],
+          "variable": [
+            {
+              "key": "title",
+              "value": "Elevate"
+            }
+          ]
+        },
+        "description": "Users can see how many days before conference start."
+      },
+      "response": []
+    },
+    {
+      "name": "Search by venue",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/conferences/searchByVenue?postalCode=569830",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "searchByVenue"
+          ],
+          "query": [
+            {
+              "key": "postalCode",
+              "value": "569830"
+            }
+          ]
+        },
+        "description": "Users can find for the conference they want based on venue postal code relating to the conference."
+      },
+      "response": []
+    },
+    {
+      "name": "Assign Speaker to Conference",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "speakerId",
+              "value": "6b153f9c70ae15d1047af230"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/conferences/assignSpeakerToConference/:title",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "assignSpeakerToConference",
+            ":title"
+          ],
+          "variable": [
+            {
+              "key": "title",
+              "value": "elevate conference"
+            }
+          ]
+        },
+        "description": "Administrators can assign speaker to conference based on speaker id."
+      },
+      "response": []
+    },
+    {
+      "name": "Assign Ticket to a conference",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "conferenceId",
+              "value": "6b153d5044548fdcc03d758d"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/tickets/assignTicketToConference/:id",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "tickets",
+            "assignTicketToConference",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "6b15727c44a43cf957e00cfc"
+            }
+          ]
+        },
+        "description": "Administrators can assign ticket to a conference based on conference id."
+      },
+      "response": []
+    },
+    {
+      "name": "Add Seat",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "seatNumber",
+              "value": "A4"
+            },
+            {
+              "key": "seatingCategory",
+              "value": "Standard"
+            },
+            {
+              "key": "status",
+              "value": "Available"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/seats/add",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "seats",
+            "add"
+          ]
+        },
+        "description": "Administrators can create seat with details like seatNumber, seatingCategory either Standard or VIP, and status either Available or booked."
+      },
+      "response": []
+    },
+    {
+      "name": "Update Seat",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "seatId",
+              "value": "6b155bae67a9336dd27fa2c7"
+            },
+            {
+              "key": "conferenceId",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "venueId",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "seatNumber",
+              "value": "A2"
+            },
+            {
+              "key": "seatingCategory",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "status",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/seats/updateSeatById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "seats",
+            "updateSeatById"
+          ]
+        },
+        "description": "Administrators can modify seat details."
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Seat",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "seatId",
+              "value": "6b155bae67a9336dd27fa2c7"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/seats/deleteSeatById",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "seats",
+            "deleteSeatById"
+          ],
+          "query": [
+            {
+              "key": "",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        },
+        "description": "Adminsitrators can delete seat based on seat id."
+      },
+      "response": []
+    },
+    {
+      "name": "Assign seat to conference and venue",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "conferenceId",
+              "value": "6b153d5044548fdcc03d758d"
+            },
+            {
+              "key": "venueId",
+              "value": "6b155fb7205f5beb8e83954b"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/seats/assignSeat/:id",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "seats",
+            "assignSeat",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "6b1574ea8e5443327026bad2"
+            }
+          ]
+        },
+        "description": "Administrators can assign seat to conference and venue based on conference id and venue id."
+      },
+      "response": []
+    },
+    {
+      "name": "BuyTIcketAndBookSeat",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "conferenceName",
+              "value": "Elevate Conference 2026"
+            },
+            {
+              "key": "passType",
+              "value": "Full Pass VIP"
+            },
+            {
+              "key": "seatNo",
+              "value": "B3"
+            },
+            {
+              "key": "userEmail",
+              "value": "john@gmail.com"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/bookings/buyTicketAndSeat",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "bookings",
+            "buyTicketAndSeat"
+          ]
+        },
+        "description": "User can buy ticket based on conference name, pass type, and book seat based on seat number and their own emai address."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Conference Schedule",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/conferences/timetable/:conferenceName?date=2026-12-14",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "timetable",
+            ":conferenceName"
+          ],
+          "query": [
+            {
+              "key": "date",
+              "value": "2026-12-14"
+            }
+          ],
+          "variable": [
+            {
+              "key": "conferenceName",
+              "value": "Elevate Conference 2026"
+            }
+          ]
+        },
+        "description": "Users can see conference schedule in chronological order in terms of start time based on the date they provide"
+      },
+      "response": []
+    },
+    {
+      "name": "Total Attendees for a conference",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/conferences/totalAttendees/:conferenceName",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "totalAttendees",
+            ":conferenceName"
+          ],
+          "variable": [
+            {
+              "key": "conferenceName",
+              "value": "Elevate Conference"
+            }
+          ]
+        },
+        "description": "Administrators and users can see the total number of people attending the conference based on conference name."
+      },
+      "response": []
+    },
+    {
+      "name": "Give feedback",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "conferenceName",
+              "value": "eleva"
+            },
+            {
+              "key": "rating",
+              "value": "5"
+            },
+            {
+              "key": "review",
+              "value": "Good"
+            },
+            {
+              "key": "userEmail",
+              "value": "mark@gmail.com"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/feedbacks/giveFeedback",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "feedbacks",
+            "giveFeedback"
+          ]
+        },
+        "description": "Users can give feedback to the conference by giving a rating number out of 5 and review which they can provide a description, and also the need to probvide their email address."
+      },
+      "response": []
+    },
+    {
+      "name": "Show rating for conference",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/conferences/showAvgRating/:conferenceName",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "conferences",
+            "showAvgRating",
+            ":conferenceName"
+          ],
+          "variable": [
+            {
+              "key": "conferenceName",
+              "value": "elevate"
+            }
+          ]
+        },
+        "description": "Show average rating out of 5 for the conference based on conference name."
+      },
+      "response": []
+    },
+    {
+      "name": "Cancel Booking",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "bookingId",
+              "value": "6b13a1e084aa1bf4b1c1d6ea"
+            },
+            {
+              "key": "userEmail",
+              "value": "john@gmail.com"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/bookings/cancelBooking",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "bookings",
+            "cancelBooking"
+          ]
+        },
+        "description": "Cancel booking based on booking id, and need to provide their own user email to prevent deleting other people's record"
+      },
+      "response": []
+    },
+    {
+      "name": "Change Seat",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "bookingId",
+              "value": "6b156cc36d0b42473eb911c3"
+            },
+            {
+              "key": "userEmail",
+              "value": "mark@gmail.com"
+            },
+            {
+              "key": "newSeatNumber",
+              "value": "A4"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/bookings/changeSeat",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "bookings",
+            "changeSeat"
+          ]
+        },
+        "description": "Users can change seat by providing their booking id, their email address, the new seat they want to change to."
+      },
+      "response": []
+    },
+    {
+      "name": "Assign speaker to session",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "speakerId",
+              "value": "6b153f9c70ae15d1047af230"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:3000/api/sessions/assignSpeaker/:id",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "sessions",
+            "assignSpeaker",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "6b15415168571f61dd49770a"
+            }
+          ]
+        },
+        "description": "Administrator can assign speaker to session based on speaker id."
+      },
+      "response": []
+    },
+    {
+      "name": "Update Ticket Status By Date",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/api/tickets/updateTicketStatusByDate",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "tickets",
+            "updateTicketStatusByDate"
+          ]
+        },
+        "description": "System auto update ticket status based on today's date."
+      },
+      "response": []
+    }
+  ]
+}

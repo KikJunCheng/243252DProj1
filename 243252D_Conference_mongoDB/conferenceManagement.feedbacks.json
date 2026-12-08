@@ -1,0 +1,17 @@
+[{
+  "_id": {
+    "$oid": "6b1568cdb588cf09b7a7d28b"
+  },
+  "userId": {
+    "$oid": "6b1546ce016fce26bc39dc78"
+  },
+  "conferenceId": {
+    "$oid": "6b153d5044548fdcc03d758d"
+  },
+  "rating": 5,
+  "review": "Good",
+  "feedbackDate": {
+    "$date": "2026-12-06T13:53:17.600Z"
+  },
+  "__v": 0
+}]
